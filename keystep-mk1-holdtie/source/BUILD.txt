@@ -1,0 +1,8 @@
+Source for the machine code embedded in ../keystep_holdtie_patch.py (CODE).
+Needs clang, ld.lld and llvm-objcopy:
+
+  T="--target=thumbv7m-none-eabi -mcpu=cortex-m3 -Os -Wall"
+  clang $T -c patch.c && clang $T -c t.s
+  ld.lld -e 0 -T l.ld patch.o t.o -o p.elf && llvm-objcopy -O binary p.elf p.bin
+
+p.bin goes at 0x0801B000. The four HOOKS addresses in the patcher branch into it.
