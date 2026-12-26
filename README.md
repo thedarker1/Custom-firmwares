@@ -15,6 +15,7 @@ in Downloads. Keep that original as your way back.
 
 cd ~/Downloads
 python3 keystep_holdtie_patch.py keystep_Firmware_Update__1_0_28.led
+
 4.	It should say Done and create keystep_1_0_28_holdtie.led.
 5.	Unplug the KeyStep, hold Record + Stop + Play while plugging in USB, and update
 with the new file in MIDI Control Center.
